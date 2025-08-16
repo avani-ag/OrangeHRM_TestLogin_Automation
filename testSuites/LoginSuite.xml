@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="OrangeHRM_TestLogin_Automation">
+    <listeners>
+        <listener class-name="utils.TestListener"/>
+
+    </listeners>
+    <test name="Login Testcases : Valid , Invalid and Edge">
+        <classes>
+            <class name="test_loginPage.test_validLogin"/>
+            <class name="test_loginPage.test_invalidLogin"/>
+            <class name="test_loginPage.test_edgeLogin"/>
+        </classes>
+    </test>
+</suite>

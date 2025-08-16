@@ -1,0 +1,57 @@
+{
+  "validLogins": [
+    {
+      "username": "Admin",
+      "password": "admin123"
+    }
+  ],
+  "invalidLogins": [
+    {
+      "username": "WrongUser",
+      "password": "admin123",
+      "error": "Invalid credentials"
+    },
+    {
+      "username": "Admin",
+      "password": "WrongPass",
+      "error": "Invalid credentials"
+    },
+    {
+      "username": "Admin",
+      "password": "Admin123",
+      "error": "Invalid credentials"
+    },
+    {
+      "username": "ADMIN",
+      "password": "ADMIN123",
+      "error": "Invalid credentials"
+    }
+  ],
+  "edgeLogins": [
+    {
+      "username": "AdminAdminAdminAdminAdminAdminAdminAdmin",
+      "password": "admin123",
+      "error": "Invalid credentials"
+    },
+    {
+      "username": "Admin",
+      "password": "adminadminadminadminadminadmin",
+      "error": "Invalid credentials"
+    },
+    {
+      "username": "!@#$%^&*",
+      "password": "admin123",
+      "error": "Invalid credentials"
+    },
+    {
+      "username": "Admin",
+      "password": "!@#$%^&*",
+      "error": "Invalid credentials"
+    },
+    {
+      "username": "exEmployee",
+      "password": "Test@123",
+      "error": "Account Disabled"
+    }
+  ]
+}
